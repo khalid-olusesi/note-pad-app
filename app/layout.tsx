@@ -56,6 +56,19 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${inter.variable} ${inter.className} h-full antialiased`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "KhalNote",
+              url: "https://note-pad-app-nu.vercel.app",
+            }),
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col">
         <ConvexClientProvider>
           <ThemeProvider

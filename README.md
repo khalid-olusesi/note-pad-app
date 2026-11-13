@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+KhalNote
 
-## Getting Started
+KhalNote is a full-stack note-taking application designed to help users capture, organize, manage, and interact with their notes. It combines traditional note-taking functionality with AI-powered features to make information easier to manage and retrieve.
 
-First, run the development server:
+Live Demo: https://note-pad-app-nu.vercel.app
 
-```bash
+Features
+
+Note Management: Create, edit, and delete notes.
+
+Tags as Folders: Organize notes using tags that function as folders.
+
+Real-time Search: Quickly find notes using search.
+
+AI-Powered Chat: Interact with your notes through AI-powered conversations.
+
+Reminders: Set reminders to keep track of important notes.
+
+Favorites: Save frequently accessed notes for quick retrieval.
+
+Trash Recovery: Recover deleted notes within a 30-day period.
+
+Data Management: Export and import application data.
+
+Rich Text Editing: Write and format notes using a rich text editor.
+
+Settings: Manage application preferences.
+
+Tech Stack
+
+Framework: Next.js
+
+Frontend: React
+
+Language: TypeScript
+
+Styling: Tailwind CSS
+
+UI Components: shadcn/ui
+
+Backend: Convex
+
+Rich Text Editor: Tiptap
+
+Form Management: React Hook Form
+
+Validation: Zod
+
+Notifications: Sonner
+
+Getting Started
+
+Prerequisites
+
+Node.js
+
+npm
+
+A Convex account
+
+Installation
+
+1. Clone the repository
+
+git clone https://github.com/khalid-olusesi/note-pad-app.git
+cd note-pad-app
+
+2. Install dependencies
+
+npm install
+
+3. Configure environment variables
+
+Create a .env.local file in the project root and configure your Convex deployment URL:
+
+NEXT_PUBLIC_CONVEX_URL=your_convex_deployment_url
+
+4. Start Convex development
+
+npx convex dev
+
+5. Start the development server
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The application separates its frontend components, backend functionality, and supporting utilities to keep the codebase organized and maintainable.
 
-## Learn More
+Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+Improve AI-powered note retrieval and interaction.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Expand note organization capabilities.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Improve application performance.
 
-## Deploy on Vercel
+Introduce additional productivity features.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Khalid Olusesi
+
+GitHub: https://github.com/khalid-olusesi
+
+LinkedIn: https://linkedin.com/in/olusesi-khalid-931a44347

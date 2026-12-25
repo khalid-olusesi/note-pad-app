@@ -2,6 +2,7 @@
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { authClient } from "@/lib/auth-client";
+import { ModeToggle } from "@/components/ui/toggle";
 import {
   Tag,
   Search,
@@ -55,29 +56,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="flex items-center gap-3">
-            {session ? (
-              <Link href="/main">
-                <Button className="bg-violet-600 hover:bg-violet-700 text-white cursor-pointer h-8 px-4 rounded-lg text-xs font-medium transition-all">
-                  Dashboard →
-                </Button>
-              </Link>
-            ) : (
-              <>
-                <Link
-                  href="/auth/login"
-                  className="text-[13px] text-zinc-400 hover:text-white transition-colors hidden sm:block"
-                >
-                  Log in
-                </Link>
-                <Link href="/auth/signup">
-                  <Button className="bg-white text-[#0c0c10] hover:bg-zinc-100 cursor-pointer h-8 px-4 rounded-lg text-xs font-semibold transition-all">
-                    Get started
-                  </Button>
-                </Link>
-              </>
-            )}
-          </div>
+          <ModeToggle />
         </div>
       </nav>
 
